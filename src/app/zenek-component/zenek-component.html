@@ -1,0 +1,48 @@
+<!--
+/*
+* File: about-component.html
+* Author: Méhes Ádm
+* Copyright: 2026, Méhes Ádám
+* Group: Szoft II-E
+* Date: 2026-12-07
+* Github: https://github.com/erosistvan/
+* Licenc: MIT
+*/
+-->
+<h2>Legjobb Zenék</h2>
+
+
+<table class="table table-striped table-info">
+    <thead>
+        <tr>
+            <th>eloado</th>
+            <th>cim</th>
+            <th>ev</th>
+            <th>mufaj</th>
+            <th>hossz</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(zene of LegjobbZenek ; track zene.cim){
+            <tr>
+                
+                     <td>{{zene.eloado }}</td>
+                   <td>  
+                    @if(zene.hossz > 50){
+                        <span class="badge text-bg-success">Dupla Album</span>
+                    }
+                </td>
+
+
+               
+                <td>{{zene.cim }}</td>
+                <td>{{zene.ev }}</td>
+                <td>{{zene.mufaj }}</td>
+                <td>{{zene.hossz }}</td>
+            </tr>
+        }
+        
+        
+    </tbody>
+</table>
+
