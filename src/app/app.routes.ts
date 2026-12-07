@@ -2,10 +2,10 @@
 /*
 * File: app.routes.ts
 * Author: Méhes Ádám
-* Copyright: 2026, Erős István
+* Copyright: 2026, Méhes Ádám
 * Group: Szoft II-E
 * Date: 2026-12-07
-* Github: https://github.com/erosistvan/
+* Github: https://github.com/BopAdam/legjobbzen-k.git
 * Licenc: MIT
 */
 
